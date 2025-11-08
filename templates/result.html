@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pencil Sketch Result</title>
+    <style>
+        body {
+            background: #f2f2f2;
+            text-align: center;
+            font-family: Arial;
+            padding: 40px;
+        }
+        img {
+            width: 45%;
+            margin: 10px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.3);
+        }
+        a {
+            display: block;
+            margin-top: 20px;
+            text-decoration: none;
+            color: white;
+            background: #4CAF50;
+            padding: 10px 20px;
+            border-radius: 5px;
+        }
+        a:hover {
+            background: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <h1>🎨 Your Pencil Sketch Result</h1>
+    <div>
+        <!-- Original -->
+        <img src="{{ url_for('static', filename='uploads/' + original_image) }}" alt="Original">
+        <!-- Sketch -->
+        <img src="{{ url_for('static', filename='output/' + sketch_image) }}" alt="Sketch">
+    </div>
+    <a href="/">Convert Another Image</a>
+</body>
+</html>
